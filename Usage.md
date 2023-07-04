@@ -33,6 +33,11 @@ used to scan and analyse these repositories. The run module will clone the given
 and execute the loaded templates on them. The results of the templates can be found inside   
 the `./results` directory.
 
+A scan can be started like:
+```console
+gitAnalyzer run -f log4shell
+```
+
 The following flags can be set for the `run` mode:  
 
 | Flags               | Usage                                  | Description                                                               |
@@ -46,6 +51,23 @@ The following flags can be set for the `run` mode:
 | --keep-data         | gitAnalyzer run --keep-data            | Don't remove the repositories once the scan is finished (default: false). |
 | --verbose           | gitAnalyzer run --verbose              | Show verbose output (default: false).                                     |
 
+## Web-UI
+To be able to use the Web-UI to monitor the current scan  
+and edit or create a template,  
+run the following commands:
 
+Change into frontend folder:
+```console
+cd ./frontend
+```
 
+Install dependencies:
+```console
+npm install
+```
 
+Start the Web-UI
+```console
+npm run start
+```
+The Web-Ui will be available at: http://localhost:3000
